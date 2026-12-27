@@ -1,0 +1,290 @@
+/* ==========================================
+ MOBILE RESPONSIVE
+========================================== */
+
+
+@media(max-width:992px){
+
+
+    .hero-section{
+
+        text-align:center;
+
+    }
+
+
+    .hero-description{
+
+        margin:auto;
+
+    }
+
+
+    .hero-search{
+
+        max-width:500px;
+
+        margin:auto;
+
+    }
+
+
+    .floating-card{
+
+        display:none;
+
+    }
+
+
+    .hero-title{
+
+        font-size:42px;
+
+    }
+
+
+}
+
+
+
+@media(max-width:576px){
+
+
+    .hero-title{
+
+        font-size:34px;
+
+    }
+
+
+    .hero-description{
+
+        font-size:15px;
+
+    }
+
+
+    .hero-info-card{
+
+        padding:14px;
+
+    }
+
+
+}
+
+@media(max-width:768px){
+
+
+.section-title h2{
+
+font-size:32px;
+
+}
+
+
+.action-card{
+
+text-align:center;
+
+}
+
+
+.action-icon{
+
+margin-left:auto;
+
+margin-right:auto;
+
+}
+
+
+}
+
+@media(max-width:768px){
+
+
+.about-section{
+
+text-align:center;
+
+}
+
+
+.experience-card{
+
+right:10px;
+
+bottom:10px;
+
+padding:18px;
+
+}
+
+
+.experience-card h2{
+
+font-size:35px;
+
+}
+
+
+.feature-item{
+
+text-align:left;
+
+}
+
+
+}
+
+@media(max-width:768px){
+
+
+.service-image{
+
+height:200px;
+
+}
+
+
+.service-content{
+
+padding:25px;
+
+}
+
+
+}
+
+@media(max-width:768px){
+
+
+.doctor-image{
+
+height:250px;
+
+}
+
+
+}
+
+@media(max-width:768px){
+
+
+.stats-card h2{
+
+font-size:34px;
+
+}
+
+
+
+.technology-card{
+
+
+position:relative;
+
+bottom:auto;
+
+left:auto;
+
+margin-top:20px;
+
+
+}
+
+
+}
+
+@media(max-width:768px){
+
+
+.testimonial-card{
+
+padding:25px;
+
+}
+
+
+}
+
+@media(max-width:768px){
+
+
+.gallery-item{
+
+height:250px;
+
+}
+
+
+.gallery-filter{
+
+gap:10px;
+
+}
+
+
+.filter-btn{
+
+padding:8px 18px;
+
+}
+
+
+}
+
+@media(max-width:768px){
+
+
+.faq-image{
+
+margin-bottom:20px;
+
+}
+
+
+.health-card{
+
+text-align:center;
+
+}
+
+
+.health-icon{
+
+margin:auto;
+
+margin-bottom:20px;
+
+}
+
+
+}
+
+@media(max-width:768px){
+
+
+.map-box iframe{
+
+height:350px;
+
+}
+
+
+.contact-section{
+
+text-align:center;
+
+}
+
+
+.contact-item{
+
+text-align:left;
+
+}
+
+
+}

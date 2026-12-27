@@ -1,0 +1,3048 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book Appointment | Shri Krishna Dental Care</title>
+
+<meta name="description"
+content="Book your dental appointment online with Shri Krishna Dental Care, Budi Barlai, Kshipra, Indore.">
+
+<!-- Bootstrap -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<!-- Google Font -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="icon"
+href="assets/images/logo/favicon.png">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fbfd;
+color:#333;
+overflow-x:hidden;
+}
+
+:root{
+
+--primary:#0D6EFD;
+--secondary:#17A2B8;
+--dark:#1F2937;
+--light:#ffffff;
+--gray:#6B7280;
+--border:#E5E7EB;
+--success:#28a745;
+
+}
+
+section{
+padding:90px 0;
+}
+
+.container{
+max-width:1200px;
+}
+
+.btn-primary{
+
+background:var(--primary);
+
+border:none;
+
+padding:14px 34px;
+
+border-radius:50px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-3px);
+
+}
+
+.navbar{
+
+background:#fff;
+
+box-shadow:0 5px 25px rgba(0,0,0,.08);
+
+}
+
+.navbar-brand{
+
+font-size:28px;
+
+font-weight:700;
+
+color:var(--primary)!important;
+
+}
+
+.nav-link{
+
+font-weight:500;
+
+margin-left:20px;
+
+}
+
+.hero{
+
+padding:170px 0 120px;
+min-height:100vh;
+display:flex;
+align-items:center;
+
+background: linear-gradient(135deg,#F8FBFD 0%,#EAF4FF 50%,#D7EEFF 100%);
+
+}
+
+.hero h1{
+
+font-size:52px;
+
+font-weight:800;
+
+margin-bottom:20px;
+
+color:var(--dark);
+
+}
+
+.hero p{
+
+font-size:18px;
+
+color:#666;
+
+margin-bottom:30px;
+
+}
+
+.hero-badge{
+
+display:inline-block;
+
+background:#E8F4FF;
+
+color:var(--primary);
+
+padding:8px 20px;
+
+border-radius:30px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+.hero img{
+
+border-radius:25px;
+
+box-shadow:0 25px 60px rgba(0,0,0,.15);
+
+transition:.4s;
+
+}
+
+.hero img:hover{
+
+transform:scale(1.02);
+
+}
+/* ===========================
+HERO CONTENT
+=========================== */
+
+.hero h1{
+
+font-size:60px;
+
+font-weight:800;
+
+line-height:1.2;
+
+color:#1f2937;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+line-height:1.8;
+
+color:#6b7280;
+
+margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin-bottom:35px;
+
+}
+
+.hero-stats{
+
+display:flex;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+margin-top:20px;
+
+}
+
+.hero-stat{
+
+background:#fff;
+
+padding:15px 20px;
+
+border-radius:15px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+font-weight:600;
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+transition:.3s;
+
+}
+
+.hero-stat:hover{
+
+transform:translateY(-6px);
+
+}
+
+.hero-stat i{
+
+color:#2E86DE;
+
+font-size:20px;
+
+}
+
+.call-btn{
+
+background:#fff;
+
+color:#2E86DE;
+
+border:2px solid #2E86DE;
+
+padding:13px 30px;
+
+border-radius:50px;
+
+font-weight:600;
+
+transition:.3s;
+
+text-decoration:none;
+
+}
+
+.call-btn:hover{
+
+background:#2E86DE;
+
+color:#fff;
+
+}
+
+.hero-image{
+
+position:relative;
+
+}
+
+.floating-card{
+
+position:absolute;
+
+background:#fff;
+
+padding:15px 20px;
+
+border-radius:15px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+font-weight:600;
+
+animation:float 3s ease-in-out infinite;
+
+}
+
+.card1{
+
+top:20px;
+
+left:-30px;
+
+}
+
+.card2{
+
+bottom:80px;
+
+right:-20px;
+
+}
+
+.card3{
+
+bottom:10px;
+
+left:40px;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+APPOINTMENT FORM
+=========================== */
+
+.booking-card{
+
+background:rgba(255,255,255,.88);
+
+backdrop-filter:blur(20px);
+
+border-radius:25px;
+
+padding:40px;
+
+box-shadow:0 20px 60px rgba(0,0,0,.08);
+
+border:1px solid rgba(255,255,255,.5);
+
+transition:.35s;
+
+}
+
+.booking-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 25px 70px rgba(46,134,222,.15);
+
+}
+
+.booking-title{
+
+font-size:34px;
+
+font-weight:700;
+
+color:#2E86DE;
+
+margin-bottom:30px;
+
+}
+
+.form-label{
+
+font-weight:600;
+
+margin-bottom:8px;
+
+}
+
+.form-control,
+.form-select{
+
+height:55px;
+
+border-radius:14px;
+
+border:1px solid #dfe6ee;
+
+padding:12px 16px;
+
+transition:.3s;
+
+}
+
+textarea.form-control{
+
+height:130px;
+
+resize:none;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+border-color:#2E86DE;
+
+box-shadow:0 0 0 .25rem rgba(46,134,222,.15);
+
+}
+
+.time-slot{
+
+min-width:120px;
+
+height:50px;
+
+border-radius:30px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.time-slot:hover{
+
+transform:translateY(-4px);
+
+}
+
+.time-slot.active{
+
+background:#2E86DE;
+
+color:#fff;
+
+border-color:#2E86DE;
+
+}
+
+.info-card{
+
+background:linear-gradient(135deg,#2E86DE,#5DADE2);
+
+color:#fff;
+
+border-radius:25px;
+
+padding:35px;
+
+box-shadow:0 20px 60px rgba(0,0,0,.12);
+
+}
+
+.info-card i{
+
+font-size:22px;
+
+margin-right:12px;
+
+}
+
+.book-btn{
+
+width:100%;
+
+height:58px;
+
+border:none;
+
+border-radius:50px;
+
+background:linear-gradient(135deg,#2E86DE,#5DADE2);
+
+font-size:18px;
+
+font-weight:600;
+
+color:#fff;
+
+transition:.3s;
+
+}
+
+.book-btn:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 20px 40px rgba(46,134,222,.3);
+
+}
+
+/* ===========================
+DOCTORS SECTION
+=========================== */
+
+.doctor-card{
+
+background:#fff;
+
+border-radius:25px;
+
+overflow:hidden;
+
+box-shadow:0 15px 45px rgba(0,0,0,.08);
+
+transition:.35s;
+
+position:relative;
+
+height:100%;
+
+}
+
+.doctor-card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 25px 60px rgba(46,134,222,.18);
+
+}
+
+.doctor-image{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.doctor-image img{
+
+width:100%;
+
+height:350px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.doctor-card:hover .doctor-image img{
+
+transform:scale(1.08);
+
+}
+
+.experience-badge{
+
+position:absolute;
+
+top:20px;
+
+left:20px;
+
+background:#2E86DE;
+
+color:#fff;
+
+padding:8px 16px;
+
+border-radius:30px;
+
+font-size:14px;
+
+font-weight:600;
+
+}
+
+.doctor-content{
+
+padding:28px;
+
+}
+
+.doctor-name{
+
+font-size:26px;
+
+font-weight:700;
+
+margin-bottom:8px;
+
+}
+
+.doctor-speciality{
+
+color:#2E86DE;
+
+font-weight:600;
+
+margin-bottom:15px;
+
+}
+
+.doctor-info{
+
+margin-bottom:20px;
+
+line-height:1.8;
+
+color:#666;
+
+}
+
+.doctor-social{
+
+display:flex;
+
+gap:12px;
+
+margin-bottom:20px;
+
+}
+
+.doctor-social a{
+
+width:42px;
+
+height:42px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:50%;
+
+background:#F4F8FC;
+
+color:#2E86DE;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+.doctor-social a:hover{
+
+background:#2E86DE;
+
+color:#fff;
+
+}
+
+.book-doctor-btn{
+
+width:100%;
+
+padding:14px;
+
+border:none;
+
+border-radius:50px;
+
+background:linear-gradient(135deg,#2E86DE,#5DADE2);
+
+color:#fff;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.book-doctor-btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">
+
+Shri Krishna Dental Care
+
+</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#navbar">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse"
+id="navbar">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#hero">Services</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#doctor">Doctors</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="appointment.html">
+Appointment
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#hero">
+Contact
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<div class="hero-badge">
+
+⭐ Trusted Dental Clinic in Indore
+
+</div>
+
+<div class="hero-badge">
+
+🟢 24×7 Emergency Dental Care
+
+</div>
+
+<div class="text-center mb-5">
+
+<span class="hero-badge">
+
+Meet Our Experts
+
+</span>
+
+<h2 class="display-5 fw-bold mt-3">
+
+Our Experienced Dentists
+
+</h2>
+
+<p class="text-muted fs-5">
+
+Our skilled dental professionals are committed to providing safe, painless, and high-quality treatment using modern technology.
+
+</p>
+
+</div>
+
+<p>
+
+Book your appointment online in less than a minute.
+
+Experience painless treatment, modern technology,
+
+and trusted dental care for your entire family.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#booking" class="btn btn-primary">
+
+Book Appointment
+
+</a>
+
+<a href="tel:+919981977600" class="call-btn">
+
+<i class="fas fa-phone"></i>
+
+Call Now
+
+</a>
+
+</div>
+
+<div class="hero-stats">
+
+<div class="hero-stat">
+
+<i class="fas fa-star"></i>
+
+4.9 Rating
+
+</div>
+
+<div class="hero-stat">
+
+<i class="fas fa-users"></i>
+
+5000+ Happy Patients
+
+</div>
+
+<div class="hero-stat">
+
+<i class="fas fa-tooth"></i>
+
+Modern Equipment
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<div class="hero-image">
+
+<img
+
+src="assets/images/hero/family-dentist.png"
+
+class="img-fluid"
+
+alt="Family Dentist">
+
+<div class="floating-card card1">
+
+⭐ 8+ Years Experience
+
+</div>
+
+<div class="floating-card card2">
+
+😊 5000+ Happy Patients
+
+</div>
+
+<div class="floating-card card3">
+
+🦷 Advanced Equipment
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+BOOK APPOINTMENT SECTION
+========================================== -->
+
+<section id="booking">
+
+<div class="container">
+
+<div class="row">
+
+<!-- Left Side -->
+
+<div class="col-lg-8">
+
+<div class="info-card">
+
+<h2 class="mb-4 fw-bold text-primary">
+
+Book Your Appointment
+
+</h2>
+
+<form id="appointmentForm">
+
+<div class="row">
+
+<!-- Patient Name -->
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Full Name *
+</label>
+<div class="input-group">
+
+<span class="input-group-text">
+
+<i class="fas fa-user"></i>
+
+</span>
+
+<input
+type="text"
+class="form-control"
+id="patientName"
+placeholder="Enter your full name"
+required>
+
+</div>
+</div>
+
+<!-- Mobile -->
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Mobile Number *
+</label>
+
+<input
+type="tel"
+class="form-control"
+id="patientPhone"
+maxlength="10"
+placeholder="9876543210"
+required>
+
+</div>
+
+<!-- Email -->
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Email
+</label>
+
+<input
+type="email"
+class="form-control"
+id="patientEmail"
+placeholder="example@gmail.com">
+
+</div>
+
+<!-- Age -->
+
+<div class="col-md-3 mb-3">
+
+<label class="form-label">
+Age
+</label>
+
+<input
+type="number"
+class="form-control"
+id="patientAge"
+min="1"
+max="120">
+
+</div>
+
+<!-- Gender -->
+
+<div class="col-md-3 mb-3">
+
+<label class="form-label">
+Gender
+</label>
+
+<select
+class="form-select"
+id="patientGender">
+
+<option value="">
+Select
+</option>
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Other</option>
+
+</select>
+
+</div>
+
+<!-- Doctor -->
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Select Doctor *
+</label>
+
+<select
+class="form-select"
+id="doctor"
+required>
+
+<option value="">
+Choose Doctor
+</option>
+
+<option>
+Dr. Ankit Agrawal (BDS)
+</option>
+
+<option>
+Dr. Vikram (BDS)
+</option>
+
+</select>
+
+</div>
+
+<!-- Treatment -->
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Treatment *
+</label>
+
+<select
+class="form-select"
+id="treatment"
+required>
+
+<option value="">
+Select Treatment
+</option>
+
+<option>Dental Checkup</option>
+
+<option>Root Canal</option>
+
+<option>Dental Implant</option>
+
+<option>Teeth Whitening</option>
+
+<option>Braces & Aligners</option>
+
+<option>Kids Dentistry</option>
+
+<option>Tooth Extraction</option>
+
+<option>Emergency Dental Care</option>
+
+</select>
+
+</div>
+
+<!-- Date -->
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Appointment Date *
+</label>
+
+<input
+type="date"
+class="form-control"
+id="appointmentDate"
+required>
+
+</div>
+
+<!-- Notes -->
+
+<div class="col-12 mb-3">
+
+<label class="form-label">
+
+Additional Notes
+
+</label>
+
+<textarea
+
+class="form-control"
+
+id="notes"
+
+rows="4"
+
+placeholder="Describe your problem (optional)">
+
+</textarea>
+
+</div>
+
+</div>
+
+<!-- TIME SLOT -->
+
+<h5 class="fw-bold mt-4 mb-3">
+
+Choose Time Slot
+
+</h5>
+
+<div class="d-flex flex-wrap gap-2 mb-4">
+
+<button type="button" class="btn btn-outline-primary time-slot">
+09:00 AM
+</button>
+
+<button type="button" class="btn btn-outline-primary time-slot">
+10:00 AM
+</button>
+
+<button type="button" class="btn btn-outline-primary time-slot">
+11:00 AM
+</button>
+
+<button type="button" class="btn btn-outline-primary time-slot">
+12:00 PM
+</button>
+
+<button type="button" class="btn btn-outline-primary time-slot">
+02:00 PM
+</button>
+
+<button type="button" class="btn btn-outline-primary time-slot">
+03:00 PM
+</button>
+
+<button type="button" class="btn btn-outline-primary time-slot">
+04:00 PM
+</button>
+
+<button type="button" class="btn btn-outline-primary time-slot">
+05:00 PM
+</button>
+
+</div>
+
+<div class="d-flex gap-3 flex-wrap">
+
+<button
+
+type="submit"
+
+id="bookAppointmentBtn"
+
+class="btn btn-primary">
+
+<i class="fas fa-calendar-check me-2"></i>
+
+Book Appointment
+
+</button>
+
+<a href="tel:+919981977600"
+
+class="btn btn-outline-primary">
+
+Call Now
+
+</a>
+
+<button
+
+type="reset"
+
+class="btn btn-outline-secondary">
+
+Reset Form
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- Right Side -->
+
+<div class="col-lg-4">
+
+<div class="card shadow border-0 rounded-4 p-4">
+
+<h4 class="text-primary fw-bold">
+
+Clinic Information
+
+</h4>
+
+<hr>
+
+<p>
+
+<i class="fas fa-map-marker-alt text-danger me-2"></i>
+
+Budi Barlai, Kshipra, Indore - 453771
+
+</p>
+
+<p>
+
+<i class="fas fa-phone text-success me-2"></i>
+
++91 9981977600
+
+</p>
+
+<p>
+
+<i class="fas fa-envelope text-primary me-2"></i>
+
+ankit2220agrawal@gmail.com
+
+</p>
+
+<p>
+
+<i class="fas fa-clock text-warning me-2"></i>
+
+Monday - Saturday
+
+<br>
+
+9:00 AM - 8:00 PM
+
+</p>
+
+<div class="alert alert-success mt-3">
+
+<strong>Emergency Care:</strong><br>
+
+Available 24×7
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+MEET OUR DOCTORS
+========================================== -->
+
+<section id="doctor" class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold text-primary">
+
+Meet Our Dentists
+
+</h2>
+
+<p class="text-muted">
+
+Experienced dentists dedicated to providing comfortable and high-quality dental care.
+
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<!-- Doctor 1 -->
+
+<div class="col-lg-6">
+
+<div class="card border-0 shadow-lg rounded-4 overflow-hidden h-100">
+
+<div class="doctor-image">
+
+<img
+src="assets/images/doctors/doctor1.jpeg"
+alt="Dr. Ankit Agrawal">
+
+<div class="experience-badge">
+
+⭐ 8+ Years Experience
+
+</div>
+
+</div>
+
+<div class="doctor-content">
+
+<h3 class="doctor-name">
+
+Dr. Ankit Agrawal
+
+</h3>
+
+<div class="doctor-speciality">
+
+BDS 
+
+</div>
+
+<div class="doctor-info">
+
+✔ Root Canal Specialist
+
+<br>
+
+✔ Smile Designing
+
+<br>
+
+✔ Cosmetic Dentistry
+
+<br>
+
+✔ Family Dental Care
+
+<br>
+
+✔ Hindi & English
+
+</div>
+
+<div class="doctor-social">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+</div>
+
+<a href="#booking">
+
+<button class="book-doctor-btn">
+
+Book Appointment
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Doctor 2 -->
+
+<div class="col-lg-6">
+
+<div class="card border-0 shadow-lg rounded-4 overflow-hidden h-100">
+
+<div class="doctor-image">
+
+<img
+src="assets/images/doctors/doctor3.jpeg"
+alt="Dr.Vikram Jatav">
+
+<div class="experience-badge">
+
+⭐ 8+ Years Experience
+
+</div>
+
+</div>
+
+<div class="doctor-content">
+
+<h3 class="doctor-name">
+
+Dr. Vikram Jatav
+
+</h3>
+
+<div class="doctor-speciality">
+
+BDS 
+
+</div>
+
+<div class="doctor-info">
+
+✔ Root Canal Specialist
+
+<br>
+
+✔ Smile Designing
+
+<br>
+
+✔ Cosmetic Dentistry
+
+<br>
+
+✔ Family Dental Care
+
+<br>
+
+✔ Hindi & English
+
+</div>
+
+<div class="doctor-social">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+</div>
+
+<a href="#booking">
+
+<button class="book-doctor-btn">
+
+Book Appointment
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==========================================
+OUR TREATMENTS
+========================================== -->
+
+<section id="treatment" class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold text-primary">
+
+Our Dental Treatments
+
+</h2>
+
+<p class="text-muted">
+
+Complete dental care for children and adults.
+
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card h-100 shadow border-0 rounded-4 text-center p-4">
+
+<i class="fa-solid fa-tooth fa-3x text-primary mb-3"></i>
+
+<h5>Dental Checkup</h5>
+
+<p>Complete oral examination and consultation.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card h-100 shadow border-0 rounded-4 text-center p-4">
+
+<i class="fa-solid fa-teeth-open fa-3x text-primary mb-3"></i>
+
+<h5>Root Canal</h5>
+
+<p>Painless root canal treatment using modern equipment.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card h-100 shadow border-0 rounded-4 text-center p-4">
+
+<i class="fa-solid fa-star fa-3x text-primary mb-3"></i>
+
+<h5>Teeth Whitening</h5>
+
+<p>Professional whitening for a brighter smile.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card h-100 shadow border-0 rounded-4 text-center p-4">
+
+<i class="fa-solid fa-screwdriver-wrench fa-3x text-primary mb-3"></i>
+
+<h5>Dental Implants</h5>
+
+<p>Permanent replacement for missing teeth.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card h-100 shadow border-0 rounded-4 text-center p-4">
+
+<i class="fa-solid fa-face-smile fa-3x text-primary mb-3"></i>
+
+<h5>Braces & Aligners</h5>
+
+<p>Correct teeth alignment with modern orthodontics.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card h-100 shadow border-0 rounded-4 text-center p-4">
+
+<i class="fa-solid fa-truck-medical fa-3x text-danger mb-3"></i>
+
+<h5>Emergency Dental Care</h5>
+
+<p>Immediate treatment for dental emergencies.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==========================================
+WHY CHOOSE US
+========================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold text-primary">
+
+Why Choose Shri Krishna Dental Care?
+
+</h2>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="card border-0 shadow rounded-4 text-center p-4 h-100">
+
+<i class="fas fa-user-md fa-3x text-primary mb-3"></i>
+
+<h5>Experienced Doctors</h5>
+
+<p>Highly skilled dentists with years of experience.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card border-0 shadow rounded-4 text-center p-4 h-100">
+
+<i class="fas fa-microscope fa-3x text-success mb-3"></i>
+
+<h5>Modern Equipment</h5>
+
+<p>Advanced technology for accurate treatment.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card border-0 shadow rounded-4 text-center p-4 h-100">
+
+<i class="fas fa-heart fa-3x text-danger mb-3"></i>
+
+<h5>Patient Care</h5>
+
+<p>Comfortable and painless dental experience.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card border-0 shadow rounded-4 text-center p-4 h-100">
+
+<i class="fas fa-award fa-3x text-warning mb-3"></i>
+
+<h5>Affordable Pricing</h5>
+
+<p>Quality treatment at reasonable prices.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+APPOINTMENT PROCESS
+========================================== -->
+
+<section id="process" class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold text-primary">
+
+Appointment Process
+
+</h2>
+
+<p class="text-muted">
+
+Book your appointment in just 4 simple steps.
+
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="card border-0 shadow text-center rounded-4 p-4 h-100">
+
+<div class="display-4 text-primary mb-3">
+
+<i class="fas fa-user-edit"></i>
+
+</div>
+
+<h5>Fill Details</h5>
+
+<p>
+
+Enter your personal details and dental concern.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card border-0 shadow text-center rounded-4 p-4 h-100">
+
+<div class="display-4 text-success mb-3">
+
+<i class="fas fa-calendar-check"></i>
+
+</div>
+
+<h5>Select Date</h5>
+
+<p>
+
+Choose your preferred appointment date & time.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card border-0 shadow text-center rounded-4 p-4 h-100">
+
+<div class="display-4 text-warning mb-3">
+
+<i class="fas fa-phone"></i>
+
+</div>
+
+<h5>Confirmation</h5>
+
+<p>
+
+Receive confirmation on your phone.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card border-0 shadow text-center rounded-4 p-4 h-100">
+
+<div class="display-4 text-danger mb-3">
+
+<i class="fas fa-smile"></i>
+
+</div>
+
+<h5>Visit Clinic</h5>
+
+<p>
+
+Visit Shri Krishna Dental Care at your booked time.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+PATIENT REVIEWS
+========================================== -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold text-primary">
+
+What Our Patients Say
+
+</h2>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+
+<div class="card border-0 shadow rounded-4 p-4 h-100">
+
+<div class="text-warning mb-3">
+
+★★★★★
+
+</div>
+
+<p>
+
+Very clean clinic and friendly staff. My treatment was completely painless.
+
+</p>
+
+<hr>
+
+<h6 class="mb-0">
+
+Rahul Sharma
+
+</h6>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card border-0 shadow rounded-4 p-4 h-100">
+
+<div class="text-warning mb-3">
+
+★★★★★
+
+</div>
+
+<p>
+
+Dr. Ankit explained everything clearly. Highly recommended for families.
+
+</p>
+
+<hr>
+
+<h6 class="mb-0">
+
+Neha Verma
+
+</h6>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card border-0 shadow rounded-4 p-4 h-100">
+
+<div class="text-warning mb-3">
+
+★★★★★
+
+</div>
+
+<p>
+
+Modern equipment, affordable fees and excellent service.
+
+</p>
+
+<hr>
+
+<h6 class="mb-0">
+
+Amit Patel
+
+</h6>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+FAQ
+========================================== -->
+
+<section id="faq" class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold text-primary">
+
+Frequently Asked Questions
+
+</h2>
+
+</div>
+
+<div class="accordion" id="faqAccordion">
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+
+Do I need to book an appointment?
+
+</button>
+
+</h2>
+
+<div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+
+<div class="accordion-body">
+
+Yes, booking an appointment helps reduce waiting time.
+
+</div>
+
+</div>
+
+</div>
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+
+Do you provide emergency treatment?
+
+</button>
+
+</h2>
+
+<div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+<div class="accordion-body">
+
+Yes, emergency dental care is available.
+
+</div>
+
+</div>
+
+</div>
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+
+Which payment methods are accepted?
+
+</button>
+
+</h2>
+
+<div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+<div class="accordion-body">
+
+Cash, UPI, Debit Card and Credit Card are accepted.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+GOOGLE MAP
+========================================== -->
+
+<section class="py-0">
+
+<iframe
+
+src="https://maps.google.com/maps?q=Shri%20Krishna%20Dental%20Care%20Budi%20Barlai%20Indore&t=&z=15&ie=UTF8&iwloc=&output=embed"
+
+width="100%"
+
+height="450"
+
+style="border:0;"
+
+loading="lazy">
+
+</iframe>
+
+</section>
+
+<!-- ==========================================
+EMERGENCY CTA
+========================================== -->
+
+<section class="py-5 bg-primary text-white text-center">
+
+<div class="container">
+
+<h2 class="fw-bold">
+
+Need Emergency Dental Care?
+
+</h2>
+
+<p class="lead">
+
+Call us anytime for immediate assistance.
+
+</p>
+
+<a
+
+href="tel:+919981977600"
+
+class="btn btn-light btn-lg mt-3">
+
+<i class="fas fa-phone me-2"></i>
+
+Call Now
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+FOOTER
+========================================== -->
+
+<footer class="bg-dark text-white pt-5 pb-4">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-4 mb-4">
+
+<h3 class="fw-bold text-info">
+
+Shri Krishna Dental Care
+
+</h3>
+
+<p>
+
+Providing quality dental care with modern technology and experienced dentists. Your healthy smile is our priority.
+
+</p>
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+</div>
+
+<div class="col-lg-4 mb-4">
+
+<h5 class="fw-bold">
+
+Quick Links
+
+</h5>
+
+<ul class="list-unstyled">
+
+<li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+
+<li><a href="#booking" class="text-white text-decoration-none">Appointment</a></li>
+
+<li><a href="#doctors" class="text-white text-decoration-none">Doctors</a></li>
+
+<li><a href="#faq" class="text-white text-decoration-none">FAQ</a></li>
+
+</ul>
+
+</div>
+
+<div class="col-lg-4 mb-4">
+
+<h5 class="fw-bold">
+
+Contact
+
+</h5>
+
+<p>
+
+<i class="fas fa-map-marker-alt me-2 text-danger"></i>
+
+Budi Barlai, Kshipra, Indore - 453771
+
+</p>
+
+<p>
+
+<i class="fas fa-phone me-2 text-success"></i>
+
++91 9981977600
+
+</p>
+
+<p>
+
+<i class="fas fa-envelope me-2 text-info"></i>
+
+ankit2220agrawal@gmail.com
+
+</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<div class="text-center">
+
+© 2026 Shri Krishna Dental Care. All Rights Reserved.
+
+</div>
+
+</div>
+
+</footer>
+
+<!-- ==========================================
+FLOATING BUTTONS
+========================================== -->
+
+<a
+href="https://wa.me/919981977600"
+class="btn btn-success rounded-circle shadow position-fixed"
+style="bottom:20px;right:20px;width:60px;height:60px;display:flex;align-items:center;justify-content:center;z-index:999;">
+
+<i class="fab fa-whatsapp fa-lg"></i>
+
+</a>
+
+<a
+href="tel:+919981977600"
+class="btn btn-primary rounded-circle shadow position-fixed"
+style="bottom:90px;right:20px;width:60px;height:60px;display:flex;align-items:center;justify-content:center;z-index:999;">
+
+<i class="fas fa-phone"></i>
+
+</a>
+
+<button
+
+id="backToTop"
+
+class="btn btn-dark rounded-circle shadow position-fixed"
+
+style="bottom:160px;right:20px;width:60px;height:60px;display:none;z-index:999;">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+<!-- ==========================================
+SUCCESS MODAL
+========================================== -->
+
+<div
+
+class="modal fade"
+
+id="successModal"
+
+tabindex="-1">
+
+<div class="modal-dialog modal-dialog-centered">
+
+<div class="modal-content border-0 rounded-4">
+
+<div class="modal-header bg-success text-white">
+
+<h5 class="modal-title">
+
+Appointment Confirmed
+
+</h5>
+
+<button
+
+type="button"
+
+class="btn-close btn-close-white"
+
+data-bs-dismiss="modal">
+
+</button>
+
+</div>
+
+<div class="modal-body text-center p-4">
+
+<i class="fas fa-check-circle text-success fa-4x mb-3"></i>
+
+<h4>
+
+Thank You!
+
+</h4>
+
+<p>
+
+Your appointment has been booked successfully.
+
+</p>
+
+<p id="appointmentID" class="fw-bold text-primary"></p>
+
+</div>
+
+<div class="modal-footer">
+
+<div class="modal-footer">
+
+<button
+type="button"
+class="btn btn-outline-primary"
+id="printReceiptBtn">
+
+🖨 Print Receipt
+
+</button>
+
+<button
+type="button"
+class="btn btn-success"
+id="successOkBtn"
+data-bs-dismiss="modal">
+
+Book Another
+
+</button>
+
+<button
+type="button"
+class="btn btn-success w-100 mt-3"
+id="whatsappBtn">
+
+<i class="fab fa-whatsapp"></i>
+
+Send on WhatsApp
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================================
+BOOTSTRAP JS
+========================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+
+const clinicWhatsApp = "919981977600";
+
+<!-- Success Modal -->
+
+<div class="modal fade" id="successModal" tabindex="-1">
+
+<div class="modal-dialog modal-dialog-centered">
+
+<div class="modal-content border-0 shadow-lg rounded-4">
+
+<div class="modal-header bg-success text-white">
+
+<h5 class="modal-title">
+
+✅ Appointment Confirmed
+
+</h5>
+
+<button
+type="button"
+class="btn-close btn-close-white"
+data-bs-dismiss="modal">
+</button>
+
+</div>
+
+<div class="modal-body">
+
+<div class="text-center mb-4">
+
+<div style="font-size:60px;">🎉</div>
+
+<h4 class="fw-bold">
+
+Appointment Booked Successfully
+
+</h4>
+
+<p class="text-muted">
+
+Thank you for choosing  Shri Krishna Dental Care.
+
+</p>
+
+</div>
+
+<table class="table">
+
+<tr>
+
+<th>Appointment ID</th>
+
+<td id="appointmentID"></td>
+
+</tr>
+
+<tr>
+
+<th>Patient</th>
+
+<td id="summaryPatient"></td>
+
+</tr>
+
+<tr>
+
+<th>Doctor</th>
+
+<td id="summaryDoctor"></td>
+
+</tr>
+
+<tr>
+
+<th>Date</th>
+
+<td id="summaryDate"></td>
+
+</tr>
+
+<tr>
+
+<th>Time</th>
+
+<td id="summaryTime"></td>
+
+</tr>
+
+<tr>
+
+<th>Status</th>
+
+<td>
+
+<span class="badge bg-warning text-dark">
+
+Pending
+
+</span>
+
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<div class="modal-footer">
+
+<button
+type="button"
+class="btn btn-outline-primary"
+id="printReceiptBtn">
+
+🖨 Print Receipt
+
+</button>
+
+<button
+class="btn btn-success"
+data-bs-dismiss="modal">
+
+Done
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================================
+CUSTOM JAVASCRIPT
+========================================== -->
+
+<script>
+
+    // ======================================
+// LAST BOOKING
+// ======================================
+
+let lastBooking = null;
+let currentAppointmentId = "";
+let backToTop=document.getElementById("backToTop");
+
+window.addEventListener("scroll",()=>{
+
+if(window.scrollY>300){
+
+backToTop.style.display="flex";
+
+}else{
+
+backToTop.style.display="none";
+
+}
+
+});
+
+backToTop.onclick=()=>{
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+// ======================================
+// BOOKING ELEMENTS
+// ======================================
+
+const appointmentDate = document.getElementById("appointmentDate");
+// ======================================
+// FORM INPUTS
+// ======================================
+
+const patientName = document.getElementById("patientName");
+const phone = document.getElementById("patientPhone");
+const email = document.getElementById("patientEmail");
+const age = document.getElementById("patientAge");
+const gender = document.getElementById("patientGender");
+const doctor = document.getElementById("doctor");
+const treatment = document.getElementById("treatment");
+const notes = document.getElementById("notes");
+
+const timeSlots = document.querySelectorAll(".time-slot");
+
+let selectedTime = "";
+
+
+// ======================================
+// APPOINTMENT ID GENERATOR
+// ======================================
+
+function generateAppointmentId(){
+
+const now = new Date();
+
+const year = now.getFullYear();
+
+const month = String(now.getMonth()+1).padStart(2,"0");
+
+const day = String(now.getDate()).padStart(2,"0");
+
+let lastNumber = localStorage.getItem("appointmentCounter");
+
+if(lastNumber===null){
+
+lastNumber=1;
+
+}else{
+
+lastNumber=parseInt(lastNumber)+1;
+
+}
+
+localStorage.setItem("appointmentCounter",lastNumber);
+
+const serial=String(lastNumber).padStart(3,"0");
+
+return `SKDC-${year}${month}${day}-${serial}`;
+
+}
+
+// ======================================
+// DISABLE PAST DATE
+// ======================================
+
+const today = new Date().toISOString().split("T")[0];
+
+appointmentDate.min = today;
+
+
+// ======================================
+// TIME SLOT SELECTION
+// ======================================
+
+timeSlots.forEach(slot=>{
+
+slot.addEventListener("click",()=>{
+
+timeSlots.forEach(btn=>{
+
+btn.classList.remove("active");
+
+});
+
+slot.classList.add("active");
+
+selectedTime=slot.innerText.trim();
+
+console.log("Selected Time :",selectedTime);
+
+});
+
+});
+
+// ======================================
+// BOOKING SYSTEM
+// ======================================
+
+// Saara booking system yahan se start hoga
+
+// ======================================
+// GET FORM
+// ======================================
+
+appointmentForm.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+if(appointmentDate.value===""){
+
+alert("Please select appointment date.");
+
+appointmentDate.focus();
+
+return;
+
+}
+
+if(selectedTime===""){
+
+alert("Please select appointment time.");
+
+return;
+}
+
+console.log("Date :",appointmentDate.value);
+
+console.log("Time :",selectedTime);
+
+// ======================================
+// DUPLICATE BOOKING CHECK
+// ======================================
+
+let appointments = JSON.parse(localStorage.getItem("appointments")) || [];
+
+const isSlotBooked = appointments.some(function(item){
+
+    return (
+        item.doctor === doctor.value &&
+        item.date === appointmentDate.value &&
+        item.time === selectedTime
+    );
+
+});
+
+if(isSlotBooked){
+
+    alert("⚠️ This appointment slot is already booked.\n\nPlease choose another time.");
+
+    return;
+
+}
+
+// ======================================
+// GENERATE APPOINTMENT ID
+// ======================================
+
+const appointmentId = generateAppointmentId();
+currentAppointmentId = appointmentId;
+console.log("Appointment ID :", appointmentId);
+
+
+
+const booking = {
+
+    appointmentId: appointmentId,
+
+    patientName: patientName.value.trim(),
+
+    phone: patientPhone.value.trim(),
+
+    email: patientEmail.value.trim(),
+
+    age: patientAge.value,
+
+    gender: patientGender.value,
+
+    doctor: doctor.value,
+
+    treatment: treatment.value,
+
+    date: appointmentDate.value,
+
+    time: selectedTime,
+
+    notes: notes.value.trim(),
+
+    status: "Pending",
+
+    createdAt: new Date().toLocaleString()
+
+};
+// Save current booking globally
+
+lastBooking = booking;
+
+    appointments = JSON.parse(localStorage.getItem("appointments")) || [];
+
+    appointments.push(booking);
+
+    localStorage.setItem("appointments", JSON.stringify(appointments));
+
+    console.log("Booking Saved");
+
+    console.log(appointments);
+
+    document.getElementById("appointmentID").innerText = appointmentId;
+
+document.getElementById("summaryPatient").innerText = patientName.value;
+
+document.getElementById("summaryDoctor").innerText = doctor.value;
+
+document.getElementById("summaryDate").innerText = appointmentDate.value;
+
+document.getElementById("summaryTime").innerText = selectedTime;
+
+const successModal = new bootstrap.Modal(
+document.getElementById("successModal")
+);
+
+successModal.show();
+
+});
+
+// ======================================
+// RESET FORM AFTER SUCCESS
+// ======================================
+
+document.getElementById("successOkBtn").addEventListener("click", function () {
+
+    // Reset Form
+    appointmentForm.reset();
+
+    // Reset Selected Time
+    selectedTime = "";
+
+    // Remove Active Time Slot
+    timeSlots.forEach(function(btn){
+        btn.classList.remove("active");
+    });
+
+    // Scroll to Booking Form
+    document.getElementById("booking").scrollIntoView({
+
+        behavior: "smooth"
+
+    });
+
+    // Focus on Name Field
+    patientName.focus();
+
+});
+
+// ======================================
+// PRINT APPOINTMENT RECEIPT
+// ======================================
+
+document.getElementById("printReceiptBtn").addEventListener("click", function(){
+
+    const receiptWindow = window.open("", "_blank", "width=800,height=900");
+
+    receiptWindow.document.write(`
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Appointment Receipt</title>
+
+<style>
+
+body{
+
+font-family:Arial,sans-serif;
+
+padding:40px;
+
+color:#333;
+
+}
+
+.header{
+
+text-align:center;
+
+border-bottom:2px solid #0d6efd;
+
+padding-bottom:20px;
+
+margin-bottom:30px;
+
+}
+
+.header h1{
+
+margin:0;
+
+color:#0d6efd;
+
+}
+
+.header p{
+
+margin:5px 0;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+}
+
+table td{
+
+padding:12px;
+
+border:1px solid #ddd;
+
+}
+
+.footer{
+
+margin-top:40px;
+
+text-align:center;
+
+font-size:14px;
+
+color:#666;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>Shri Krishna Dental Care</h1>
+
+<p>Budi Barlai, Kshipra, Indore - 453771</p>
+
+<p>📞 9981977600</p>
+
+</div>
+
+<h2 style="text-align:center;">
+
+Appointment Receipt
+
+</h2>
+
+<table>
+
+<tr>
+
+<td><strong>Appointment ID</strong></td>
+
+<td>${currentAppointmentId}</td>
+
+</tr>
+
+<tr>
+
+<td><strong>Patient Name</strong></td>
+
+<td>${patientName.value}</td>
+
+</tr>
+
+<tr>
+
+<td><strong>Doctor</strong></td>
+
+<td>${doctor.value}</td>
+
+</tr>
+
+<tr>
+
+<td><strong>Treatment</strong></td>
+
+<td>${treatment.value}</td>
+
+</tr>
+
+<tr>
+
+<td><strong>Date</strong></td>
+
+<td>${appointmentDate.value}</td>
+
+</tr>
+
+<tr>
+
+<td><strong>Time</strong></td>
+
+<td>${selectedTime}</td>
+
+</tr>
+
+<tr>
+
+<td><strong>Status</strong></td>
+
+<td>Pending</td>
+
+</tr>
+
+</table>
+
+<div class="footer">
+
+<p>
+
+Thank you for choosing Shri Krishna Dental Care.
+
+</p>
+
+<p>
+
+Please arrive 10 minutes before your appointment.
+
+</p>
+
+</div>
+
+</body>
+
+</html>
+
+`);
+
+    receiptWindow.document.close();
+
+    receiptWindow.print();
+
+});
+
+document.getElementById("whatsappBtn").addEventListener("click", function () {
+
+    const message =
+`🦷 *Shri Krishna Dental Care*
+
+Hello,
+
+Your appointment has been booked successfully.
+
+📋 *Appointment ID:* ${appointmentId}
+
+👤 *Patient:* ${patientName.value}
+
+👨‍⚕️ *Doctor:* ${doctor.value}
+
+🦷 *Treatment:* ${treatment.value}
+
+📅 *Date:* ${appointmentDate.value}
+
+🕒 *Time:* ${selectedTime}
+
+📍 Shri Krishna Dental Care
+Budhi Barlai, Kshipra, Indore
+
+📞 9981977600
+
+Thank you for choosing Shri Krishna Dental Care.`;
+
+    const url =
+`https://wa.me/${clinicWhatsApp}?text=${encodeURIComponent(message)}`;
+
+    window.open(url, "_blank");
+
+});
+const clinicWhatsApp = "919981977600";
+
+document.getElementById("whatsappBtn").addEventListener("click", function(){
+
+    if(!lastBooking){
+
+        alert("No booking found.");
+
+        return;
+
+    }
+
+    const message =
+
+`🦷 *Shri Krishna Dental Care*
+
+Hello,
+
+Your appointment has been booked successfully.
+
+📋 Appointment ID:
+${lastBooking.appointmentId}
+
+👤 Patient:
+${lastBooking.patientName}
+
+👨‍⚕️ Doctor:
+${lastBooking.doctor}
+
+🦷 Treatment:
+${lastBooking.treatment}
+
+📅 Date:
+${lastBooking.date}
+
+🕒 Time:
+${lastBooking.time}
+
+📍 Shri Krishna Dental Care
+Budhi Barlai, Kshipra, Indore
+
+📞 9981977600
+
+Thank you for choosing Shri Krishna Dental Care.`;
+
+    const url =
+`https://wa.me/${clinicWhatsApp}?text=${encodeURIComponent(message)}`;
+
+    window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+
+</html>

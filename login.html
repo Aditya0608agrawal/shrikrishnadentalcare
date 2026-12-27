@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Shri Krishna Dental Care | Admin Login
+</title>
+
+<!-- Bootstrap -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<!-- Font Awesome -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<!-- Google Font -->
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<style>
+
+/*======================================
+ROOT VARIABLES
+======================================*/
+
+:root{
+
+--primary:#2E86DE;
+
+--secondary:#5DADE2;
+
+--success:#58D68D;
+
+--danger:#E74C3C;
+
+--warning:#F4D03F;
+
+--dark:#2C3E50;
+
+--light:#F8FBFD;
+
+--white:#ffffff;
+
+--shadow:0 20px 60px rgba(0,0,0,.12);
+
+--radius:22px;
+
+}
+
+
+/*======================================
+GLOBAL
+======================================*/
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:linear-gradient(135deg,#F8FBFD,#EAF5FF,#DCEEFF);
+
+min-height:100vh;
+
+overflow-x:hidden;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+position:relative;
+
+}
+
+
+/*======================================
+BACKGROUND CIRCLES
+======================================*/
+
+body::before{
+
+content:"";
+
+position:absolute;
+
+width:420px;
+
+height:420px;
+
+background:#2E86DE22;
+
+border-radius:50%;
+
+top:-120px;
+
+left:-100px;
+
+filter:blur(10px);
+
+}
+
+body::after{
+
+content:"";
+
+position:absolute;
+
+width:350px;
+
+height:350px;
+
+background:#5DADE233;
+
+border-radius:50%;
+
+bottom:-100px;
+
+right:-70px;
+
+filter:blur(15px);
+
+}
+
+
+/*======================================
+MAIN CONTAINER
+======================================*/
+
+.login-wrapper{
+
+width:100%;
+
+max-width:1200px;
+
+margin:auto;
+
+padding:25px;
+
+position:relative;
+
+z-index:2;
+
+}
+
+
+/*======================================
+LOGIN CARD
+======================================*/
+
+.login-card{
+
+background:rgba(255,255,255,.75);
+
+backdrop-filter:blur(18px);
+
+border-radius:25px;
+
+box-shadow:var(--shadow);
+
+overflow:hidden;
+
+}
+
+
+/*======================================
+LEFT PANEL
+======================================*/
+
+.left-panel{
+
+background:linear-gradient(135deg,
+#2E86DE,
+#5DADE2);
+
+color:white;
+
+padding:70px 45px;
+
+height:100%;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.left-panel img{
+
+width:100%;
+
+max-width:380px;
+
+margin-bottom:35px;
+
+animation:float 4s ease-in-out infinite;
+
+}
+
+.left-panel h2{
+
+font-weight:700;
+
+font-size:34px;
+
+margin-bottom:15px;
+
+}
+
+.left-panel p{
+
+font-size:16px;
+
+opacity:.95;
+
+line-height:1.8;
+
+}
+
+
+/*======================================
+RIGHT PANEL
+======================================*/
+
+.right-panel{
+
+padding:60px;
+
+background:white;
+
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+margin-bottom:25px;
+
+}
+
+.logo i{
+
+font-size:38px;
+
+color:var(--primary);
+
+}
+
+.logo h3{
+
+font-weight:700;
+
+color:var(--dark);
+
+margin:0;
+
+}
+
+.sub-title{
+
+color:#777;
+
+margin-bottom:35px;
+
+}
+
+
+/*======================================
+FORM LABEL
+======================================*/
+
+.form-label{
+
+font-weight:600;
+
+color:var(--dark);
+
+}
+
+
+/*======================================
+INPUT GROUP
+======================================*/
+
+.input-group{
+
+margin-bottom:22px;
+
+}
+
+.input-group-text{
+
+background:#EEF7FF;
+
+border:none;
+
+color:var(--primary);
+
+}
+
+.form-control{
+
+height:55px;
+
+border:none;
+
+background:#F8FBFD;
+
+}
+
+.form-control:focus{
+
+background:white;
+
+border:2px solid var(--primary);
+
+box-shadow:none;
+
+}
+
+
+/*======================================
+SHOW PASSWORD BUTTON
+======================================*/
+
+#togglePassword{
+
+cursor:pointer;
+
+}
+
+
+/*======================================
+REMEMBER ROW
+======================================*/
+
+.options{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:25px;
+
+font-size:14px;
+
+}
+
+.options a{
+
+text-decoration:none;
+
+color:var(--primary);
+
+font-weight:600;
+
+}
+
+
+/*======================================
+LOGIN BUTTON
+======================================*/
+
+.login-btn{
+
+width:100%;
+
+height:55px;
+
+border:none;
+
+border-radius:15px;
+
+background:linear-gradient(135deg,
+#2E86DE,
+#5DADE2);
+
+color:white;
+
+font-size:17px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.login-btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 15px 30px rgba(46,134,222,.35);
+
+}
+
+
+/*======================================
+FOOTER
+======================================*/
+
+.footer{
+
+margin-top:30px;
+
+text-align:center;
+
+font-size:14px;
+
+color:#888;
+
+}
+
+
+/*======================================
+FLOAT ANIMATION
+======================================*/
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/*======================================
+RESPONSIVE
+======================================*/
+
+@media(max-width:991px){
+
+.left-panel{
+
+display:none;
+
+}
+
+.right-panel{
+
+padding:40px 30px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.right-panel{
+
+padding:30px 20px;
+
+}
+
+.logo h3{
+
+font-size:24px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-wrapper">
+
+<div class="login-card">
+
+<div class="row g-0">
+
+<!-- LEFT PANEL -->
+
+<div class="col-lg-6">
+
+<div class="left-panel">
+
+<img
+src="assets/images/hero/family-dentist.png"
+alt="Dentist">
+
+<h2>
+
+Shri Krishna Dental Care
+
+</h2>
+
+<p>
+
+Secure Admin Portal for managing appointments,
+patients and clinic operations.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- RIGHT PANEL -->
+
+<div class="col-lg-6">
+
+<div class="right-panel">
+
+<div class="logo">
+
+<i class="fa-solid fa-tooth"></i>
+
+<h3>Admin Login</h3>
+
+</div>
+
+<p class="sub-title">
+
+Welcome back! Please login to continue.
+
+</p>
+
+<!-- FORM STARTS HERE -->
+
+<form id="loginForm">
+
+<!-- Username -->
+
+<div class="mb-3">
+
+<label class="form-label">
+
+Username
+
+</label>
+
+<div class="input-group">
+
+<span class="input-group-text">
+
+<i class="fa fa-user"></i>
+
+</span>
+
+<input
+type="text"
+class="form-control"
+id="username"
+placeholder="Enter Username"
+required>
+
+</div>
+
+</div>
+
+
+<!-- Password -->
+
+<div class="mb-3">
+
+<label class="form-label">
+
+Password
+
+</label>
+
+<div class="input-group">
+
+<span class="input-group-text">
+
+<i class="fa fa-lock"></i>
+
+</span>
+
+<input
+type="password"
+class="form-control"
+id="password"
+placeholder="Enter Password"
+required>
+
+<span
+class="input-group-text"
+id="togglePassword">
+
+<i class="fa fa-eye"></i>
+
+</span>
+
+</div>
+
+</div>
+
+
+<!-- Remember Me -->
+
+<div class="options">
+
+<div class="form-check">
+
+<input
+class="form-check-input"
+type="checkbox"
+id="rememberMe">
+
+<label
+class="form-check-label"
+for="rememberMe">
+
+Remember Me
+
+</label>
+
+</div>
+
+<a href="#">
+
+Forgot Password?
+
+</a>
+
+</div>
+
+
+<!-- Login Button -->
+
+<button
+type="submit"
+class="login-btn"
+id="loginBtn">
+
+<i class="fa fa-right-to-bracket"></i>
+
+Login
+
+</button>
+
+</form>
+
+
+<!-- Divider -->
+
+<div class="text-center my-4">
+
+<hr>
+
+</div>
+
+
+
+
+
+<!-- Footer -->
+
+<div class="footer">
+
+© 2026 Shri Krishna Dental Care
+
+<br>
+
+All Rights Reserved.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Loading Modal -->
+
+<div
+class="modal fade"
+id="loadingModal"
+data-bs-backdrop="static"
+tabindex="-1">
+
+<div class="modal-dialog modal-dialog-centered">
+
+<div class="modal-content border-0 shadow">
+
+<div class="modal-body text-center p-5">
+
+<div
+class="spinner-border text-primary mb-3">
+
+</div>
+
+<h5>
+
+Please Wait...
+
+</h5>
+
+<p class="text-muted">
+
+Checking Credentials...
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Success Toast -->
+
+<div
+class="toast-container position-fixed top-0 end-0 p-3">
+
+<div
+id="successToast"
+class="toast text-bg-success border-0">
+
+<div class="d-flex">
+
+<div class="toast-body">
+
+Login Successful
+
+</div>
+
+<button
+type="button"
+class="btn-close btn-close-white me-2 m-auto"
+data-bs-dismiss="toast">
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Error Toast -->
+
+<div
+class="toast-container position-fixed top-0 end-0 p-3">
+
+<div
+id="errorToast"
+class="toast text-bg-danger border-0">
+
+<div class="d-flex">
+
+<div class="toast-body">
+
+Invalid Username or Password
+
+</div>
+
+<button
+type="button"
+class="btn-close btn-close-white me-2 m-auto"
+data-bs-dismiss="toast">
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+/*
+
+=====================================
+
+PART 3 STARTS FROM HERE
+
+JavaScript will come in next part.
+
+=====================================
+
+*/
+
+// ======================================
+// SESSION CHECK
+// ======================================
+
+if(localStorage.getItem("adminLoggedIn") === "true"){
+
+    window.location.href = "admin.html";
+
+}
+
+// ======================================
+// ELEMENTS
+// ======================================
+
+const loginForm = document.getElementById("loginForm");
+
+const username = document.getElementById("username");
+
+const password = document.getElementById("password");
+
+const rememberMe = document.getElementById("rememberMe");
+
+const togglePassword = document.getElementById("togglePassword");
+
+const loginBtn = document.getElementById("loginBtn");
+
+const loadingModal = new bootstrap.Modal(
+document.getElementById("loadingModal")
+);
+
+const successToast = new bootstrap.Toast(
+document.getElementById("successToast")
+);
+
+const errorToast = new bootstrap.Toast(
+document.getElementById("errorToast")
+);
+
+// ======================================
+// SHOW / HIDE PASSWORD
+// ======================================
+
+togglePassword.addEventListener("click",function(){
+
+const icon = this.querySelector("i");
+
+if(password.type==="password"){
+
+password.type="text";
+
+icon.classList.remove("fa-eye");
+
+icon.classList.add("fa-eye-slash");
+
+}else{
+
+password.type="password";
+
+icon.classList.remove("fa-eye-slash");
+
+icon.classList.add("fa-eye");
+
+}
+
+});
+
+// ======================================
+// REMEMBER ME
+// ======================================
+
+if(localStorage.getItem("rememberUsername")){
+
+username.value = localStorage.getItem("rememberUsername");
+
+rememberMe.checked = true;
+
+}
+
+// ======================================
+// LOGIN FORM
+// ======================================
+
+loginForm.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+// Validation
+
+if(username.value.trim()===""){
+
+username.focus();
+
+errorToast.show();
+
+document.querySelector("#errorToast .toast-body").innerHTML =
+"Please enter username.";
+
+return;
+
+}
+
+if(password.value.trim()===""){
+
+password.focus();
+
+errorToast.show();
+
+document.querySelector("#errorToast .toast-body").innerHTML =
+"Please enter password.";
+
+return;
+
+}
+
+// Loading
+
+loadingModal.show();
+
+loginBtn.disabled = true;
+
+// Fake Server Delay
+
+setTimeout(function(){
+
+loadingModal.hide();
+
+loginBtn.disabled = false;
+
+// LOGIN CHECK
+
+if(
+
+username.value==="admin"
+
+&&
+
+password.value==="admin123"
+
+){
+
+// Session
+
+localStorage.setItem("adminLoggedIn","true");
+
+// Remember Username
+
+if(rememberMe.checked){
+
+localStorage.setItem(
+
+"rememberUsername",
+
+username.value
+
+);
+
+}else{
+
+localStorage.removeItem("rememberUsername");
+
+}
+
+// Success
+
+document.querySelector("#successToast .toast-body").innerHTML =
+
+"Welcome Admin 👋";
+
+successToast.show();
+
+// Redirect
+
+setTimeout(function(){
+
+window.location.href="admin.html";
+
+},1200);
+
+}
+
+else{
+
+document.querySelector("#errorToast .toast-body").innerHTML=
+
+"Invalid Username or Password";
+
+errorToast.show();
+
+}
+
+},1500);
+
+});
+
+</script>
+
+</body>
+
+</html>
